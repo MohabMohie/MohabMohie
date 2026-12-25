@@ -1,6 +1,10 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/AutomatestHQ/.github/main/profile/assets/hero-light-1280x360.png" width="100%" alt="Automatest — Mohab Mohie — SHAFT Engine, ChaosEngine, ChaosControl, ChaosTerminal & ChaosCut">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AutomatestHQ/.github/main/profile/assets/hero-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AutomatestHQ/.github/main/profile/assets/hero-light.png">
+  <img src="https://raw.githubusercontent.com/AutomatestHQ/.github/main/profile/assets/hero-light.png" width="100%" alt="Automatest — Mohab Mohie — SHAFT Engine, ChaosEngine, ChaosControl, ChaosTerminal & ChaosCut">
+</picture>
 
 # Mohab Mohie
 
